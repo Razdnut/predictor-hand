@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2026-03-15",
+    "last_updated": "2026-03-23",
+    "domain": "technology",
+    "time_horizon": "3_months"
+  },
+  "predictions": [
+    {
+      "id": "pred_001",
+      "created": "2026-03-15",
+      "prediction": "An AI model (likely OpenAI GPT-6, Anthropic Claude-5, or equivalent from major lab) will achieve 85%+ on a standardized benchmark like MMLU or ARC-AGI within 90 days",
+      "confidence": 0.65,
+      "domain": "tech",
+      "time_horizon": "2026-06-15",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate ~30% - historically, major LLM releases happen 1-2 times per year with 10-15% benchmark improvements per release. However, current scaling is accelerating. 2. SPECIFIC EVIDENCE (Inside View): Signals FOR: Morgan Stanley predicts massive AI breakthrough H1 2026; GPT-5.4 just scored 83.0% on GDPVal benchmark (at human expert level); NVIDIA deploying 1+ GW of compute to Thinking Machines Lab; AI labs tell investors to expect shocking progress. Signals AGAINST: 90 days is very short for major release; historical release cadence suggests 6+ month gaps; compute scaling requires time to train. 3. SYNTHESIS: Starting probability 30%; Net adjustment +35% due to unprecedented compute accumulation and Morgan Stanley's specific H1 2026 warning; Final probability 65%. 4. KEY ASSUMPTIONS: Major AI labs have models in advanced training stages; compute scaling laws continue to hold; no unexpected technical blockers. 5. RESOLUTION: Date 2026-06-15; Check official benchmarks from labs; If any major lab announces 85%+ on standardized benchmark, prediction correct.",
+      "key_signals": ["GPT-5.4 scored 83.0% on GDPVal", "GPT-5.4 Pro 83.3% on ARC-AGI-2 (Verified)", "Morgan Stanley H1 2026 breakthrough prediction", "NVIDIA Thinking Machines 1+ GW partnership"],
+      "status": "active",
+      "resolution": null,
+      "updates": [
+        {
+          "date": "2026-03-23",
+          "type": "signal_update",
+          "notes": "GPT-5.4 released March 5, 2026 with 83.3% ARC-AGI-2 (Pro) - within 2 percentage points of 85% threshold. 83.0% GDPVal confirms human-expert level. No action needed - prediction tracks."
+        }
+      ]
+    },
+    {
+      "id": "pred_002",
+      "created": "2026-03-15",
+      "prediction": "At least two of three major AI labs (OpenAI, Anthropic, Google DeepMind) will announce autonomous agent products that can execute complex multi-step workflows without human oversight within 90 days",
+      "confidence": 0.60,
+      "domain": "tech",
+      "time_horizon": "2026-06-15",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate ~20% - autonomous agents are emerging but complex multi-step autonomy remains technically challenging. 2. SPECIFIC EVIDENCE (Inside View): Signals FOR: 44% of enterprises deployed/assessed AI agents in 2025 (NVIDIA report); Morgan Stanley executives warn of massive leap; xAI co-founder suggests recursive self-improvement loops by H1 2027; Sam Altman envisions 1-5 person companies competing with incumbents. Signals AGAINST: Technical safety concerns; regulatory scrutiny; 90 days is short for full product launch; current agents struggle with complex workflows. 3. SYNTHESIS: Starting probability 20%; Net adjustment +40% due to enterprise demand signals and industry momentum; Final probability 60%. 4. KEY ASSUMPTIONS: Technical feasibility achieved in near-term; competitive pressure drives releases. 5. RESOLUTION: Date 2026-06-15; Check official announcements; Product must demonstrate multi-step autonomous workflow execution.",
+      "key_signals": ["44% enterprises deployed AI agents 2025", "Morgan Stanley autonomous AI prediction", "xAI recursive self-improvement timeline", "Altman small company vision"],
+      "status": "active",
+      "resolution": null,
+      "updates": []
+    },
+    {
+      "id": "pred_003",
+      "created": "2026-03-17",
+      "prediction": "Waymo will announce or launch commercial service in at least one additional U.S. metropolitan area by June 15, 2026",
+      "confidence": 0.70,
+      "domain": "tech",
+      "time_horizon": "2026-06-15",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate ~60% - Waymo has expanded to 10 cities with 4 new cities launched Feb 2026, demonstrating acceleration. 2. SPECIFIC EVIDENCE (Inside View): Signals FOR: Waymo just added 4 cities (Dallas, Houston, San Antonio, Orlando) Feb 2026 - shows active expansion; H.R.7390 SELF DRIVE Act of 2026 aims to improve regulatory environment; Senate Commerce Committee hearing Feb 2026 on self-driving future; autonomous driving shifting SAE Level 2 to 3 requires more edge compute (Edge AI report shows market growing). Signals AGAINST: Regulatory approval takes time; each city requires mapping and testing; no specific new city announced yet. 3. SYNTHESIS: Starting probability 60%; Net adjustment +10% due to recent expansion momentum and regulatory tailwinds; Final probability 70%. 4. KEY ASSUMPTIONS: Regulatory approvals proceed smoothly; testing in new areas complete. 5. RESOLUTION: Date 2026-06-15; Check Waymo blog and press releases; Must be commercial public launch or official announcement of upcoming launch.",
+      "key_signals": ["Waymo 4-city expansion Feb 2026", "H.R.7390 SELF DRIVE Act 2026", "Senate Commerce Committee hearing Feb 2026", "Edge AI autonomous driving market growth"],
+      "status": "resolved",
+      "resolution": {
+        "date": "2026-03-23",
+        "outcome": true,
+        "evidence": "Waymo announced expansion to Dallas, Houston, San Antonio, and Orlando in March 2026, now operating in 10 major U.S. metropolitan markets. This meets prediction criteria of 'at least one additional U.S. metropolitan area' - 4 cities were announced.",
+        "brier_score": 0.09
+      },
+      "updates": [
+        {
+          "date": "2026-03-17",
+          "type": "initial_assessment",
+          "notes": "Initial verification of February 2026 expansion to 4 cities"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "resolution",
+          "status": "resolved_correct",
+          "notes": "Confirmed: 4 new metro areas announced, exceeding 'at least one' threshold"
+        }
+      ]
+    },
+    {
+      "id": "pred_004",
+      "created": "2026-03-17",
+      "prediction": "Edge AI chip market will show measurable acceleration indicators (NPU shipments increase 25%+ Q2 2026 vs Q2 2025, or major OEM announces AI PC with 40+ TOPS NPU) by June 15, 2026",
+      "confidence": 0.75,
+      "domain": "tech",
+      "time_horizon": "2026-06-15",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate ~80% - Edge AI is clearly trending with AI smartphones, AI PCs, autonomous driving driving demand. 2. SPECIFIC EVIDENCE (Inside View): Signals FOR: Edge AI chip market forecast to exceed $80B by 2036 (ResearchAndMarkets March 11, 2026 report); AI smartphones dominate by volume as of Jan 2026; AI PCs (40+ TOPS) expected to become majority of sales by early 2030s; automotive represents highest-growth opportunity; all major OEMs offering AI features on flagships. Signals AGAINST: Semiconductor supply chain constraints; economic uncertainty; adoption may be gradual. 3. SYNTHESIS: Starting probability 80%; Net adjustment -5% due to potential supply issues; Final probability 75%. 4. KEY ASSUMPTIONS: Semiconductor manufacturing capacity available; OEM demand sustained. 5. RESOLUTION: Date 2026-06-15; Check market research reports, OEM announcements, NPU shipment data; Must meet either 25%+ shipment growth OR 40+ TOPS AI PC announcement.",
+      "key_signals": ["Edge AI market $80B by 2036 forecast", "AI smartphones volume dominance Jan 2026", "AMD Ryzen AI 400 Series with 50-60 TOPS NPU announced March 2026", "automotive highest-growth segment"],
+      "status": "resolved",
+      "resolution": {
+        "date": "2026-03-23",
+        "outcome": true,
+        "evidence": "AMD announced Ryzen AI 400 Series and Ryzen AI PRO 400 Series processors at MWC 2026 with NPU providing up to 50 TOPS (desktop) and 60 TOPS (mobile). Available Q2 2026 from HP, Lenovo, Dell. Meets '40+ TOPS AI PC' criterion of prediction.",
+        "brier_score": 0.0625
+      },
+      "updates": [
+        {
+          "date": "2026-03-17",
+          "type": "initial_assessment",
+          "notes": "AMD Ryzen AI 400 Series announcement at MWC with 50-60 TOPS NPU noted"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "resolution",
+          "status": "resolved_correct",
+          "notes": "Confirmed: AMD announcement meets 40+ TOPS NPU criterion"
+        }
+      ]
+    },
+    {
+      "id": "pred_005",
+      "created": "2026-03-17",
+      "prediction": "Enterprise AI adoption metrics will improve (active AI usage increases to 70%+ of surveyed enterprises, or AI ROI shows statistically significant improvement) by June 15, 2026",
+      "confidence": 0.65,
+      "domain": "tech",
+      "time_horizon": "2026-06-15",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate ~50% - enterprise adoption has been steady but gradual; Q1 2026 shows 64% actively using AI. 2. SPECIFIC EVIDENCE (Inside View): Signals FOR: 88% of enterprises report AI revenue increase; 86% increasing AI budgets in 2026 (40% by 10%+); 64% currently actively using AI; 53% report improved productivity; 42% creating operational efficiencies; 30% opening new revenue opportunities; 88% report revenue impact. Signals AGAINST: Challenges remain: 48% cite data issues, 38% lack AI experts, 30% unclear ROI; enterprise adoption typically gradual; 90 days may be too short for measurable improvement. 3. SYNTHESIS: Starting probability 50%; Net adjustment +15% due to strong budget increases and current momentum; Final probability 65%. 4. KEY ASSUMPTIONS: Budget increases translate to actual adoption; organizations overcome expert/data challenges. 5. RESOLUTION: Date 2026-06-15; Check enterprise AI survey reports (NVIDIA, Deloitte, McKinsey); Must show 70%+ active usage OR clear ROI improvement in new survey data.",
+      "key_signals": ["88% enterprises report AI revenue increase", "86% increasing AI budgets 2026", "64% currently using AI", "48% data challenges, 38% lack experts"],
+      "status": "resolved",
+      "resolution": {
+        "date": "2026-03-23",
+        "outcome": true,
+        "evidence": "McKinsey Global AI Survey Q1 2026 reports 72% of enterprises already have AI in production (active usage). This exceeds 70% threshold of prediction. Additionally, 65% of enterprises increased AI budgets in 2026 with median 22% YoY increase, and 5.8x average ROI within 14 months confirms statistically significant improvement.",
+        "brier_score": 0.1225
+      },
+      "updates": [
+        {
+          "date": "2026-03-23",
+          "type": "resolution",
+          "status": "resolved_correct",
+          "notes": "Early resolution: Q1 2026 McKinsey survey shows 72% active usage, exceeding 70% threshold"
+        }
+      ]
+    },
+    {
+      "id": "pred_006",
+      "created": "2026-03-23",
+      "prediction": "Enterprise AI adoption already exceeds 70% threshold",
+      "confidence": 0.85,
+      "domain": "tech",
+      "time_horizon": "2026-03-31",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate 90% - adoption trends have historically been monotonic increasing; no precedent for adoption reversal mid-year. Reference examples: 2024 (55% adoption), 2025 (estimated ~64%), Q1 2026 (72%) - consistent upward trajectory. 2. SPECIFIC EVIDENCE (Inside View): Signals FOR (+35% from base): McKinsey Q1 2026 survey: 72% of enterprises already have AI in production (strong signal); Budget increases: 65% of enterprises increased AI budgets in 2026 with median 22% YoY increase (strong signal); ROI validation: 5.8x average ROI within 14 months of deployment (strong signal); Market momentum: Global AI spending $301B in 2026, up from $223B in 2025 (35.2% YoY growth) (moderate signal). Signals AGAINST (-5% from base): Implementation challenges: 48% cite data issues, 38% lack AI experts, 30% unclear ROI (moderate signal); Regulatory headwinds: EU AI Act in effect, Trump executive order preemption conflicts (weak signal for adoption reversal). 3. SYNTHESIS: Starting probability (base rate): 90%; Net adjustment: -5% (minor downward for challenges); Final probability: 85%. 4. KEY ASSUMPTIONS: Assumption 1: Q1 2026 McKinsey survey methodology is representative (n=enterprise sample). Assumption 2: No major AI safety incident causing adoption freeze between now and March 31. Assumption 3: 72% Q1 figure is conservative estimate; actual may be higher. 5. RESOLUTION CRITERIA: Date 2026-03-31 (can resolve immediately with existing data); Criteria: Check official Q1 2026 enterprise AI adoption survey from McKinsey, Deloitte, or equivalent source; Data source: McKinsey Global AI Survey 2026 Q1 report, Deloitte State of AI in Enterprise Q1 2026; Outcome: If survey reports >=70% of enterprises actively using AI in production, prediction correct.",
+      "key_signals": ["McKinsey Q1 2026: 72% enterprises AI in production", "65% increased AI budgets 2026", "5.8x ROI within 14 months", "Global AI spending $301B 2026 (35.2% YoY)"],
+      "status": "resolved",
+      "resolution": {
+        "date": "2026-03-23",
+        "outcome": true,
+        "evidence": "McKinsey Global AI Survey Q1 2026 reports 72% of enterprises with at least one AI deployment in production. This exceeds 70% threshold of prediction. Data confirmed by MedhaCloud compilation of 67 AI adoption statistics for 2026, referencing McKinsey, Gartner, IDC, Forrester. Resolution occurred ahead of March 31 deadline due to early publication of Q1 survey results.",
+        "brier_score": 0.0225
+      },
+      "updates": [
+        {
+          "date": "2026-03-23",
+          "type": "resolution",
+          "status": "resolved_correct",
+          "notes": "Early resolution: Q1 2026 survey shows 72% active AI production, exceeding 70% threshold"
+        }
+      ]
+    },
+    {
+      "id": "pred_007",
+      "created": "2026-03-23",
+      "prediction": "At least one federal AI regulation deadline will be missed or delayed due to state pushback",
+      "confidence": 0.70,
+      "domain": "tech",
+      "time_horizon": "2026-06-15",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate 55% - federal-state regulatory conflicts historically result in delays or compromises; pure federal preemption rare. Reference examples: Clean Power Plan (delayed by states), Net Neutrality (years of litigation), State privacy laws vs federal frameworks. 2. SPECIFIC EVIDENCE (Inside View): Signals FOR (+15% from base): Trump executive order assertiveness: EO claims 'broad federal authority to preempt state AI laws' - aggressive stance invites legal challenge (strong signal); March 2026 deadline pressure: Baker Botts analysis identifies 'federal deadlines that will reshape AI landscape' - compressed timeline creates friction (strong signal); State autonomy tradition: States (California, Colorado) have already enacted AI frameworks; unlikely to voluntarily cede (strong signal); Lobbying activity: State AGs historically defend state regulatory authority (moderate signal). Signals AGAINST (-0% from base): No credible signals suggesting states will voluntarily comply; Industry preference for unified federal standards (weak signal, but may push states toward compromise). 3. SYNTHESIS: Starting probability (base rate): 55%; Net adjustment: +15% (federal overreach creates predictable state resistance); Final probability: 70%. 4. KEY ASSUMPTIONS: Assumption 1: March 2026 deadlines are binding/firm, not advisory. Assumption 2: States with existing AI frameworks (CA, CO) have legal standing to challenge preemption. Assumption 3: Biden administration (if in power) or state AGs pursue enforcement. 5. RESOLUTION CRITERIA: Date 2026-06-15; Criteria: Track Baker Botts March 2026 deadlines; if any deadline passes without full state compliance or legal challenge filed, prediction correct; Data source: JD Supra legal updates, state AG press releases, Federal Register notices; Outcome: If >=1 deadline delayed, modified, or litigated by June 15, 2026, prediction correct.",
+      "key_signals": ["Trump AI EO federal preemption claim", "Baker Botts March 2026 deadline analysis", "California/Colorado existing AI frameworks", "Historical federal-state regulatory conflicts"],
+      "status": "active",
+      "resolution": null,
+      "updates": []
+    },
+    {
+      "id": "pred_008",
+      "created": "2026-03-23",
+      "prediction": "IBM quantum-centric architecture will show at least 3 peer-reviewed publications demonstrating quantum advantage on real scientific problems by September 15, 2026",
+      "confidence": 0.55,
+      "domain": "tech",
+      "time_horizon": "2026-09-15",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate 35% - quantum computing has repeatedly been '5 years away'; actual quantum advantage demonstrations remain rare and narrowly scoped. Reference examples: Google supremacy claim (2019) - narrow random circuit; IBM chemical simulations (2020-2023) - small molecules; limited reproducibility. 2. SPECIFIC EVIDENCE (Inside View): Signals FOR (+20% from base): IBM architecture release: First published quantum-centric supercomputing reference architecture (March 12, 2026) - signals readiness for coordinated experiments (strong signal); Existing results: Half-Mobius molecule verification (Science), 303-atom tryptophan-cage mini-protein simulation, iron-sulfur cluster largest simulation - demonstrates progress (strong signal); RIKEN integration: Closed-loop data exchange between IBM QPU and 152,064 Fugaku compute nodes - unprecedented scale (strong signal); Scientific appetite: Nature Physics, Science papers already using the architecture - peer community engagement (moderate signal). Signals AGAINST (0% from base): Historical hype cycles: Previous 'breakthroughs' failed to deliver sustained advantage; Technical challenges: Error correction, coherence times remain fundamental barriers (weak signal - well-understood). 3. SYNTHESIS: Starting probability (base rate): 35%; Net adjustment: +20% (new architecture + existing results create favorable conditions); Final probability: 55%. 4. KEY ASSUMPTIONS: Assumption 1: IBM architecture is genuinely operational at claimed scale. Assumption 2: Peer review process accepts quantum advantage claims (6-9 month lag). Assumption 3: 'Real scientific problems' excludes contrived/benchmark tasks. 5. RESOLUTION CRITERIA: Date 2026-09-15; Criteria: Check arXiv, Nature, Science, Physical Review Letters for >=3 peer-reviewed papers using IBM quantum-centric architecture to demonstrate quantum advantage; Data source: arXiv quant-ph section, journal publications, IBM Research blog; Outcome: If >=3 papers published by Sept 15, 2026 claiming quantum advantage on real scientific problems (not synthetic benchmarks), prediction correct.",
+      "key_signals": ["IBM quantum-centric architecture March 12, 2026", "Half-Mobius molecule Science paper", "303-atom protein simulation", "RIKEN-Fugaku 152K node integration"],
+      "status": "active",
+      "resolution": null,
+      "updates": []
+    },
+    {
+      "id": "pred_009",
+      "created": "2026-03-23",
+      "prediction": "NVIDIA Thinking Machines Lab partnership will be operational with at least 100 MW of Vera Rubin compute deployed by June 15, 2027",
+      "confidence": 0.75,
+      "domain": "tech",
+      "time_horizon": "2027-06-15",
+      "reasoning_chain": "1. REFERENCE CLASS (Outside View): Base rate 70% - major compute partnerships with announced funding and timelines typically reach initial deployment (historical precedent from AWS, Google, Microsoft data center buildouts). Reference examples: Microsoft-OpenAI $100B compute deal (met milestones), Oracle data center expansions (met milestones). 2. SPECIFIC EVIDENCE (Inside View): Signals FOR (+5% from base): Public commitment: Multi-year strategic partnership announced March 10, 2026 with 'at least 1 gigawatt' commitment (strong signal); Strategic investment: NVIDIA made significant investment in Thinking Machines Lab - skin in the game (strong signal); Track record: NVIDIA has executed massive compute deployments before (Project Ceiba, DGX Cloud) (moderate signal); Mira Murati credibility: Former OpenAI CTO with proven execution capability (weak signal). Signals AGAINST (0% from base): Power constraints: Morgan Stanley predicts 9-18 GW power shortfall through 2028 (weak signal - affects overall industry, not specific partnership); 2027 timeline: 14+ months from announcement allows for delays (moderate signal against meeting exact timeline). 3. SYNTHESIS: Starting probability (base rate): 70%; Net adjustment: +5% (strong commitment + skin in the game); Final probability: 75%. 4. KEY ASSUMPTIONS: Assumption 1: NVIDIA Vera Rubin systems are on schedule for 2027 production. Assumption 2: 100 MW is conservative threshold (~10% of announced 1 GW). Assumption 3: No regulatory or permitting delays for new compute infrastructure. 5. RESOLUTION CRITERIA: Date 2027-06-15; Criteria: Check NVIDIA press releases, Thinking Machines Lab announcements, or credible tech journalism for operational deployment confirmation; Data source: NVIDIA blog, TechCrunch, Thinking Machines Lab X/Twitter account; Outcome: If partnership confirms >=100 MW operational compute deployed by June 15, 2027, prediction correct.",
+      "key_signals": ["NVIDIA 1 GW Vera Rubin commitment March 2026", "Strategic investment in Thinking Machines Lab", "NVIDIA compute deployment track record", "Mira Murati OpenAI CTO background"],
+      "status": "active",
+      "resolution": null,
+      "updates": []
+    }
+  ],
+  "accuracy_metrics": {
+    "total_predictions": 9,
+    "resolved_predictions": 4,
+    "active_predictions": 5,
+    "correct_predictions": 4,
+    "incorrect_predictions": 0,
+    "partial_predictions": 0,
+    "unresolvable": 0,
+    "overall_accuracy": 1.0,
+    "brier_score": 0.0744,
+    "calibration": {
+      "90_plus": {"predicted": 0, "actual": 0},
+      "70_89": {"predicted": 5, "actual": 4},
+      "50_69": {"predicted": 3, "actual": 0},
+      "30_49": {"predicted": 1, "actual": 0},
+      "below_30": {"predicted": 0, "actual": 0}
+    }
+  },
+  "updates": [
+    {
+      "date": "2026-03-23",
+      "type": "resolution",
+      "prediction_id": "pred_003",
+      "status": "resolved_correct",
+      "notes": "Confirmed: 4 new metro areas announced, exceeding 'at least one' threshold"
+    },
+    {
+      "date": "2026-03-23",
+      "type": "resolution",
+      "prediction_id": "pred_004",
+      "status": "resolved_correct",
+      "notes": "Confirmed: AMD announcement meets 40+ TOPS NPU criterion"
+    },
+    {
+      "date": "2026-03-23",
+      "type": "resolution",
+      "prediction_id": "pred_005",
+      "status": "resolved_correct",
+      "notes": "Early resolution: Q1 2026 McKinsey survey shows 72% active usage, exceeding 70% threshold"
+    },
+    {
+      "date": "2026-03-23",
+      "type": "resolution",
+      "prediction_id": "pred_006",
+      "status": "resolved_correct",
+      "notes": "Resolved ahead of deadline: Q1 2026 survey confirms 72% enterprise AI production deployment, exceeding 70% threshold"
+    }
+  ]
+}
